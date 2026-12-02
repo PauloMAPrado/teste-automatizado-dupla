@@ -1,0 +1,143 @@
+{
+    "title": "ta-03",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 1365,
+            "height": 991,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "url": "https://www.saucedemo.com/",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://www.saucedemo.com/",
+                    "title": "Swag Labs"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Username"
+                ],
+                [
+                    "[data-test='username']"
+                ],
+                [
+                    "xpath///*[@data-test=\"username\"]"
+                ],
+                [
+                    "pierce/[data-test='username']"
+                ]
+            ],
+            "offsetY": 26,
+            "offsetX": 129.5
+        },
+        {
+            "type": "change",
+            "value": "standard_user",
+            "selectors": [
+                [
+                    "aria/Username"
+                ],
+                [
+                    "[data-test='username']"
+                ],
+                [
+                    "xpath///*[@data-test=\"username\"]"
+                ],
+                [
+                    "pierce/[data-test='username']"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Password"
+                ],
+                [
+                    "[data-test='password']"
+                ],
+                [
+                    "xpath///*[@data-test=\"password\"]"
+                ],
+                [
+                    "pierce/[data-test='password']"
+                ]
+            ],
+            "offsetY": 18,
+            "offsetX": 94.5
+        },
+        {
+            "type": "change",
+            "value": "secret_sauce",
+            "selectors": [
+                [
+                    "aria/Password"
+                ],
+                [
+                    "[data-test='password']"
+                ],
+                [
+                    "xpath///*[@data-test=\"password\"]"
+                ],
+                [
+                    "pierce/[data-test='password']"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Enter"
+        },
+        {
+            "type": "keyUp",
+            "key": "Enter",
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "[data-test='add-to-cart-sauce-labs-backpack']"
+                ],
+                [
+                    "xpath///*[@data-test=\"add-to-cart-sauce-labs-backpack\"]"
+                ],
+                [
+                    "pierce/[data-test='add-to-cart-sauce-labs-backpack']"
+                ]
+            ],
+            "offsetY": 16,
+            "offsetX": 33
+        },
+        {
+            "type": "waitForElement",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Cart, 1 items",
+                    "aria/[role=\"generic\"]"
+                ],
+                "[data-test='shopping-cart-badge']",
+                "xpath///*[@data-test=\"shopping-cart-badge\"]",
+                "pierce/[data-test='shopping-cart-badge']"
+            ]
+        }
+    ]
+}

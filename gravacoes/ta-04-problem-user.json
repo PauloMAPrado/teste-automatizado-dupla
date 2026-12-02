@@ -1,0 +1,352 @@
+{
+    "title": "at-04-problem-user",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 1365,
+            "height": 945,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "url": "https://www.saucedemo.com/",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://www.saucedemo.com/",
+                    "title": "Swag Labs"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Username"
+                ],
+                [
+                    "[data-test='username']"
+                ],
+                [
+                    "xpath///*[@data-test=\"username\"]"
+                ],
+                [
+                    "pierce/[data-test='username']"
+                ]
+            ],
+            "offsetY": 18,
+            "offsetX": 133.5
+        },
+        {
+            "type": "change",
+            "target": "main",
+            "selectors": [
+                "aria/Username",
+                "[data-test='username']",
+                "xpath///*[@data-test=\"username\"]",
+                "pierce/[data-test='username']"
+            ],
+            "value": "problem_user"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Password"
+                ],
+                [
+                    "[data-test='password']"
+                ],
+                [
+                    "xpath///*[@data-test=\"password\"]"
+                ],
+                [
+                    "pierce/[data-test='password']"
+                ]
+            ],
+            "offsetY": 21,
+            "offsetX": 69.5
+        },
+        {
+            "type": "change",
+            "value": "secret_sauce",
+            "selectors": [
+                [
+                    "aria/Password"
+                ],
+                [
+                    "[data-test='password']"
+                ],
+                [
+                    "xpath///*[@data-test=\"password\"]"
+                ],
+                [
+                    "pierce/[data-test='password']"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Login[role=\"button\"]"
+                ],
+                [
+                    "[data-test='login-button']"
+                ],
+                [
+                    "xpath///*[@data-test=\"login-button\"]"
+                ],
+                [
+                    "pierce/[data-test='login-button']"
+                ],
+                [
+                    "text/Login"
+                ]
+            ],
+            "offsetY": 32,
+            "offsetX": 84.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "[data-test='add-to-cart-sauce-labs-backpack']"
+                ],
+                [
+                    "xpath///*[@data-test=\"add-to-cart-sauce-labs-backpack\"]"
+                ],
+                [
+                    "pierce/[data-test='add-to-cart-sauce-labs-backpack']"
+                ]
+            ],
+            "offsetY": 22,
+            "offsetX": 70
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Cart, 1 items"
+                ],
+                [
+                    "[data-test='shopping-cart-link']"
+                ],
+                [
+                    "xpath///*[@data-test=\"shopping-cart-link\"]"
+                ],
+                [
+                    "pierce/[data-test='shopping-cart-link']"
+                ]
+            ],
+            "offsetY": 17,
+            "offsetX": 18
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Checkout"
+                ],
+                [
+                    "[data-test='checkout']"
+                ],
+                [
+                    "xpath///*[@data-test=\"checkout\"]"
+                ],
+                [
+                    "pierce/[data-test='checkout']"
+                ],
+                [
+                    "text/Checkout"
+                ]
+            ],
+            "offsetY": 25,
+            "offsetX": 58.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/First Name"
+                ],
+                [
+                    "[data-test='firstName']"
+                ],
+                [
+                    "xpath///*[@data-test=\"firstName\"]"
+                ],
+                [
+                    "pierce/[data-test='firstName']"
+                ]
+            ],
+            "offsetY": 30,
+            "offsetX": 52.5
+        },
+        {
+            "type": "change",
+            "value": "Ana",
+            "selectors": [
+                [
+                    "aria/First Name"
+                ],
+                [
+                    "[data-test='firstName']"
+                ],
+                [
+                    "xpath///*[@data-test=\"firstName\"]"
+                ],
+                [
+                    "pierce/[data-test='firstName']"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Last Name"
+                ],
+                [
+                    "[data-test='lastName']"
+                ],
+                [
+                    "xpath///*[@data-test=\"lastName\"]"
+                ],
+                [
+                    "pierce/[data-test='lastName']"
+                ]
+            ],
+            "offsetY": 24,
+            "offsetX": 75.5
+        },
+        {
+            "type": "change",
+            "value": "Silva",
+            "selectors": [
+                [
+                    "aria/Last Name"
+                ],
+                [
+                    "[data-test='lastName']"
+                ],
+                [
+                    "xpath///*[@data-test=\"lastName\"]"
+                ],
+                [
+                    "pierce/[data-test='lastName']"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Zip/Postal Code"
+                ],
+                [
+                    "[data-test='postalCode']"
+                ],
+                [
+                    "xpath///*[@data-test=\"postalCode\"]"
+                ],
+                [
+                    "pierce/[data-test='postalCode']"
+                ]
+            ],
+            "offsetY": 23,
+            "offsetX": 89.5
+        },
+        {
+            "type": "change",
+            "value": "75460000",
+            "selectors": [
+                [
+                    "aria/Zip/Postal Code"
+                ],
+                [
+                    "[data-test='postalCode']"
+                ],
+                [
+                    "xpath///*[@data-test=\"postalCode\"]"
+                ],
+                [
+                    "pierce/[data-test='postalCode']"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Continue"
+                ],
+                [
+                    "[data-test='continue']"
+                ],
+                [
+                    "xpath///*[@data-test=\"continue\"]"
+                ],
+                [
+                    "pierce/[data-test='continue']"
+                ],
+                [
+                    "text/Continue"
+                ]
+            ],
+            "offsetY": 24,
+            "offsetX": 62.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Finish"
+                ],
+                [
+                    "[data-test='finish']"
+                ],
+                [
+                    "xpath///*[@data-test=\"finish\"]"
+                ],
+                [
+                    "pierce/[data-test='finish']"
+                ],
+                [
+                    "text/Finish"
+                ]
+            ],
+            "offsetY": 19,
+            "offsetX": 134.5
+        },
+        {
+            "type": "waitForElement",
+            "target": "main",
+            "selectors": [
+                "aria/Thank you for your order!",
+                "[data-test='complete-header']",
+                "xpath///*[@data-test=\"complete-header\"]",
+                "pierce/[data-test='complete-header']",
+                "text/Thank you for"
+            ]
+        }
+    ]
+}
