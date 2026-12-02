@@ -49,7 +49,7 @@
 ![TA-03 problem_user](evidencias/ta-03-problem-user.jpeg)
 ![TA-04 problem_user](evidencias/ta-04-problem-user.jpeg)
 
-Vídeo da reprodução: ![Reprodução em dupla](WhatsApp Video 2026-12-02 at 19.38.55.mp4)
+Vídeo da reprodução: [Reprodução em dupla](WhatsApp%20Video%202026-12-02%20at%2019.38.55.mp4)
 
 ## Defeito encontrado
 https://github.com/PauloMAPrado/teste-automatizado-dupla/issues/1
